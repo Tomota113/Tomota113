@@ -1,144 +1,94 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vcenter=true&random=false&width=650&height=50&lines=Bonjour%2C+je+suis+Ibrahim+Tomota+%F0%9F%90%8D;%C3%89tudiant+en+IA+%26+Data+Science+%F0%9F%A7%A0;Software+Engineer+%26+Machine+Learning+%F0%9F%9A%80;Bienvenue+sur+mon+profil+GitHub+!+%E2%9C%A8" alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <i>"Transforming data into intelligent insights & building resilient software with passion."</i>
-</p>
+# Hi, I'm Ibrahim Modibo Tomota 👋
 
-<p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=itomota11@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-Me%20Contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/ibrahim-tomota-056756330" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Ibrahim%20Tomota-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Tomota113" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Tomota113-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Localisation-Mali%20%F0%9F%87%B2%F0%9F%87%B1-008751?style=for-the-badge" alt="Localisation" />
-</p>
+**AI & Edge Engineering (L3 AI) · TinyML on ESP32, Deep Reinforcement Learning & Full-Stack Systems**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-tomota113.github.io-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://tomota113.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim%20Tomota-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-tomota-056756330)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-itomota11-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/itomota11)
+[![Kaggle](https://img.shields.io/badge/Kaggle-ibrahimtomota-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ibrahimtomota)
+[![Email](https://img.shields.io/badge/Email-itomota11%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itomota11@gmail.com)
+![Location](https://img.shields.io/badge/Bamako-Mali-14B53A?style=for-the-badge)
+
+</div>
 
 ---
 
-## 👨‍💻 À Propos de Moi
+### About Me
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📌 Informations Clés</h3>
-      <ul>
-        <li>🎓 <b>Formation :</b> Étudiant en Licence 2 - <i>IA & Science des Données</i></li>
-        <li>📍 <b>Localisation :</b> Bamako, Mali 🇲🇱</li>
-        <li>💬 <b>Langues :</b> Français, Bambara, Anglais technique</li>
-        <li>🚀 <b>Spécialités :</b> Software Engineering, Machine Learning, Computer Vision & Edge AI</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Domaines d'Expertise & Objectifs</h3>
-      <ul>
-        <li>🧠 <b>Machine Learning & Deep Learning :</b> Modélisation prédictive, NLP, Vision par ordinateur (YOLO)</li>
-        <li>🖥️ <b>Logiciels & Applications Autonomes :</b> Conception d'exécutables de bureau et d'APIs résilientes</li>
-        <li>📊 <b>Data Analytics & Optimisation :</b> Traitement, valorisation et déploiement de modèles en production</li>
-        <li>💡 <b>Mission :</b> Créer des technologies robustes répondant à des défis économiques et sociétaux concrets</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+- 🎓 **3rd-Year AI Engineering Student (Licence 3 IA)** focused on deploying practical intelligence under real hardware, energy, and offline constraints.
+- ⚡ **Core Engineering Focus:** Zero-heap **TinyML & DSP on ESP32** microcontrollers, **Deep Reinforcement Learning** benchmarks, imbalanced tabular ML pipelines, and **offline-first full-stack web & desktop systems**.
+- 🌍 **Collective Builder:** Core contributor at **[SahelBridge](https://github.com/SahelBridge)** (robotics & applied AI in the Sahel) and **[FarafinaLabs](https://github.com/FarafinaLabs)** (Edge AI & local-impact engineering).
+- 🤝 **Open to:** AI / ML Engineering internships, Embedded & Edge AI collaborations, and high-impact software roles.
 
 ---
 
-## 🌟 Vitrines & Projets Phares
+### Flagship Engineering Projects
 
-### 👗 [Chic & Cheap — Logiciel de Bureau & Gestion Commerciale](https://github.com/Tomota113/chic_and_cheap)
-> **Application de bureau moderne autonome pour commerces et boutiques de prêt-à-porter.**  
-> *Fournie avec exécutable autonome en 1 clic (Windows `.exe` & binaire Linux x86_64) sans prérequis Python.*
-
-[![Release](https://img.shields.io/github/v/release/Tomota113/chic_and_cheap?style=flat-square&color=38BDF8)](https://github.com/Tomota113/chic_and_cheap/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/Tomota113/chic_and_cheap/blob/main/LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg?style=flat-square)](https://github.com/Tomota113/chic_and_cheap/releases)
-
-- 🔐 Hachage sécurisé des accès par rôle (`bcrypt`), base locale embarquée `SQLite3`.
-- 💳 Caisse, gestion d'articles (tailles, couleurs, seuils de stock) et génération automatique de tickets PDF.
-- 📦 **[⬇️ Télécharger l'exécutable autonome](https://github.com/Tomota113/chic_and_cheap/releases/latest)**
+| Project | Domain | Engineering Highlights | Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[F1-RL Lab (`Pilotage_autonome`)](https://github.com/Tomota113/Pilotage_autonome)** | Deep Reinforcement Learning | Benchmarks **11 RL algorithms** (PPO, SAC, TD3, TQC, DQN, QR-DQN...) vs 2 classical controllers on **8 unseen real F1 tracks** (TUM FTM) under variable grip ($\mu = 1.0 \to 0.6$). | Python, PyTorch, SB3, FastAPI, React | [Repo](https://github.com/Tomota113/Pilotage_autonome) |
+| **[ESP32 Predictive Maintenance](https://github.com/Tomota113/esp32-predictive-maintenance)** | Industrial Edge AI & TinyML | 200Hz MPU6050 + DHT11 acquisition, 64-pt Hamming FFT DSP, **0-heap 3-tree Random Forest** C++ inference (`<35 µs`), `<100 ms` safety cutoff FSM, Python MLOps & **128/128 tests**. | C++17, PlatformIO, ESP32, TinyML, Python | [Repo](https://github.com/Tomota113/esp32-predictive-maintenance) · [Live Simulator](https://tomota113.github.io/simulateur-banc-industriel/) |
+| **[GestureOS AI](https://github.com/Tomota113/gestureos-ai)** | Embedded TinyML & HCI | ESP32 + MPU6050 + LCD 1602 gesture controller with 64-feature session-split pipeline, explicit `UNKNOWN` class rejection, and **100+ automated Python & native C++ tests**. | C++, ESP32, Python, Scikit-Learn | [Repo](https://github.com/Tomota113/gestureos-ai) |
+| **[PharmaLab Pro](https://github.com/Tomota113/pharmalab-pro)** | HealthTech & Offline PWA | Offline-first pharmacology platform featuring **3D WebGL `.sdf` molecules**, PK simulation curves, 8 clinical prescription audit cases, and SM-2 spaced repetition. | JavaScript, WebGL, Service Workers, Vercel | [Repo](https://github.com/Tomota113/pharmalab-pro) · [Live App](https://pharmalab-pro-dfgsp2.vercel.app) |
+| **[Energy Fraud Detection](https://github.com/Tomota113/detection_de_fraude)** | Applied ML & Fin/Energy | Utility theft pipeline on imbalanced STEG Tunisia data (5.58% positives) with **30+ engineered features**, LightGBM / XGBoost / CatBoost CV (**0.8548 ROC-AUC**), and Streamlit UI. | Python, LightGBM, XGBoost, CatBoost, Streamlit | [Repo](https://github.com/Tomota113/detection_de_fraude) |
+| **[WARABA — SahelBridge](https://github.com/Tomota113/WARABA_SahelBridge)** | Robotics & Parametric CAD | Combat robot engineering suite for **MaliBots Challenge 2026**: single-source parametric geometry, interactive offline 3D viewer, A3 blueprints & jury dossier. | Three.js, Node.js, Python, CAD | [Repo](https://github.com/Tomota113/WARABA_SahelBridge) |
 
 ---
 
-### 🏥 [PharmaLab Pro — Plateforme d'Excellence en Pharmacologie](https://github.com/Tomota113/pharmalab-pro)
-> **Progressive Web App (PWA) médicale et visualisateur moléculaire 3D pour étudiants et praticiens.**  
-> *Déployée en production sur Vercel avec fonctionnement 100% hors-ligne.*
+### Selected Additional Work
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-pharmalab--pro.vercel.app-0d9488?style=flat-square&logo=vercel)](https://pharmalab-pro-dfgsp2.vercel.app)
-[![PWA](https://img.shields.io/badge/PWA-100%25%20Offline-4f46e5?style=flat-square)](https://pharmalab-pro-dfgsp2.vercel.app)
-
-- 🧬 Exploration 3D de structures moléculaires actives (`.sdf`) et index thérapeutique des antalgiques.
-- 💊 Base de données pharmacologique adaptée au contexte de santé et conformité LNME.
-
----
-
-### 🛡️ [Sentinel-Edge — SafeHome Africa (FarafinaLabs)](https://github.com/FarafinaLabs/Sentinel_edge)
-> **Système embarqué de vidéosurveillance intelligente Edge AI & détection d'intrusions.**
-
-[![Vision](https://img.shields.io/badge/Inference-YOLOv8%20CPU-brightgreen?style=flat-square)](https://github.com/FarafinaLabs/Sentinel_edge)
-[![OpenCV](https://img.shields.io/badge/Vision-OpenCV%204.8-5C3EE8?style=flat-square)](https://github.com/FarafinaLabs/Sentinel_edge)
-
-- 📹 Ingestion de flux vidéo RTSP/Webcam avec inférence ultra-légère optimisée pour CPU (YOLOv8n).
-- 🚨 Détection en temps réel de franchissement de périmètre et passerelle d'alertes télécom / Telegram.
+| Project | Summary | Stack |
+| :--- | :--- | :--- |
+| **[Restauro (`restaurant-management`)](https://github.com/Tomota113/restaurant-management)** | Real-time tablet POS, Kitchen Display System (KDS), floor plan, RBAC & atomic recipe/BOM stock deduction | TypeScript, React, Express, SQLite WAL, WebSockets |
+| **[Bambara ↔ French Translator (`project_chat_bot`)](https://github.com/Tomota113/project_chat_bot)** | Low-resource African NLP chatbot with corpus cleaning pipelines, lexicon generation & BLEU evaluation | Python, NLP, PyTorch |
+| **[Sentinel-Edge (`FarafinaLabs/Sentinel_edge`)](https://github.com/FarafinaLabs/Sentinel_edge)** | CPU-optimized YOLOv8n intrusion detection over RTSP/webcam streams with Telegram alerts | Python, YOLOv8, OpenCV |
+| **[Chic & Cheap (`chic_and_cheap`)](https://github.com/Tomota113/chic_and_cheap)** | Offline-first retail & boutique management desktop app with bcrypt role auth & PDF receipts | Python, Tkinter, SQLite3 |
+| **[i151 Arena Agent (`mon-bot`)](https://github.com/Tomota113/mon-bot)** | Competitive game-playing AI bot with card tracking, custom heuristic evaluation & adversarial stress tests | Python, Algorithms |
 
 ---
 
-## 🌍 Suite Innovation & IA pour le Mali
+### Technical Stack
 
-Projets conçus et présentés comme Proofs of Concept (PoC) pour la valorisation du numérique :
+**AI, Machine Learning & RL**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1572B6?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-| Projet | Domaine | Stack Technique | Dépôt |
-|---|---|---|---|
-| **Mali Smart City AI** | Plateforme Unifiée Bamako | Python, Isolation Forest, Streamlit | [🔗 Accéder](https://github.com/Tomota113/mali-smart-city-ai) |
-| **Mali Med Triage AI** | HealthTech & Télémédecine | OpenCV, Scikit-Learn, Streamlit | [🔗 Accéder](https://github.com/Tomota113/mali-med-triage-ai) |
-| **Mali Agri Price Predictor** | Prédiction Prix Denrées | Machine Learning, Random Forest | [🔗 Accéder](https://github.com/Tomota113/mali-agri-price-predictor) |
-| **Mali Energy Anomaly** | Détection Fraude STEG | Time-Series ML, Isolation Forest | [🔗 Accéder](https://github.com/Tomota113/mali-energy-anomaly-detector) |
-| **Mali AI Security Orchestrator** | Cyberdéfense & MicroVM | Agents IA, Sandboxes, Streamlit | [🔗 Accéder](https://github.com/Tomota113/mali-ai-security-orchestrator) |
-| **Mali Smart Inventory** | Commerce & Prévision Stock | Random Forest, Time Series | [🔗 Accéder](https://github.com/Tomota113/mali-smart-inventory-forecast) |
+**Edge AI, Embedded & Robotics**  
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
+![TinyML](https://img.shields.io/badge/TinyML-0F766E?style=flat-square)
+![ArduinoFFT](https://img.shields.io/badge/DSP%20%2F%20FFT-1E293B?style=flat-square)
 
----
-
-## 🛠️ Stack Technique & Compétences
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
+**Full-Stack, Data & Tooling**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-## 📈 Statistiques GitHub
+### GitHub Activity
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Tomota113&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Statistiques GitHub" />
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tomota113&layout=compact&theme=tokyonight&hide=html,css" alt="Langages les plus utilisés" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Tomota113&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Ibrahim Tomota GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Tomota113&layout=compact&theme=tokyonight&hide=html,css" alt="Most Used Languages" />
+</div>
 
 ---
 
-## 📬 Me Contacter
+<div align="center">
 
-<p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=itomota11@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Envoyer%20un%20Email-via%20Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Web Gmail" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/ibrahim-tomota-056756330" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Ibrahim%20Tomota-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+**[🌐 Portfolio](https://tomota113.github.io)** · **[💼 LinkedIn](https://www.linkedin.com/in/ibrahim-tomota-056756330)** · **[🪪 Digital Card](https://tomota113.github.io/phoenix-lab/)** · **[✉️ Email Me](mailto:itomota11@gmail.com)**
 
-<p align="center">
-  <i>⚡ "The best way to predict the future is to invent it." – Alan Kay</i>
-</p>
+</div>
